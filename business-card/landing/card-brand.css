@@ -13,7 +13,6 @@
 .course-note strong{color:#f3ce78;font-family:'Cinzel',serif;font-size:11pt;font-weight:700;letter-spacing:.055em;line-height:1}
 .course-note span{color:#fff;font-family:'Libre Baskerville',serif;font-size:8.5pt;font-weight:400;line-height:1.05}
 .brand-logo{box-shadow:0 0 .8mm #f3ce78cc,0 0 2mm #f3ce7866}
-.identity h1,.identity .person{ text-shadow:0 0 .6mm #ffe7a6,0 0 1.6mm #f3ce7880}
 .identity .person:before,.identity .person:after{box-shadow:0 0 1mm #f3ce78}
 .qr img{box-shadow:0 0 1mm #f3ce7880}
 .course-note{border-top:0}

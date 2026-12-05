@@ -90,7 +90,6 @@ body {
   line-height: 1.05;
   letter-spacing: -.055em;
   white-space: nowrap;
-  text-shadow: 0 0 .6mm #ffe7a6, 0 0 1.6mm #f3ce7880;
 }
 
 .identity .person {
@@ -104,7 +103,6 @@ body {
   font-weight: 600;
   line-height: 1;
   white-space: nowrap;
-  text-shadow: 0 0 .5mm #ffe7a6, 0 0 1.3mm #f3ce7880;
 }
 
 .identity .person::before,
