@@ -92,6 +92,15 @@ body {
   white-space: nowrap;
 }
 
+.identity h1::after {
+  content: '';
+  display: block;
+  width: 76%;
+  height: 2.4mm;
+  margin: .15mm auto .1mm;
+  background: url('name-divider.svg') center / 100% 100% no-repeat;
+}
+
 .identity .person {
   display: flex;
   align-items: center;
