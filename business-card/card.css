@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Montserrat:wght@500;700&family=Cinzel:wght@700&family=Playfair+Display:ital,wght@1,600&display=swap');
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;display:grid;place-items:center;background:#e9eaf0;color:#fff;font-family:'DM Sans',sans-serif}
 .card{width:85.6mm;height:54mm;padding:3mm 3.8mm 2.5mm;display:grid;grid-template-columns:minmax(0,1fr) 21mm;grid-template-rows:24mm auto 1fr;grid-template-areas:'identity qr' 'slogan slogan' 'course course';column-gap:2.4mm;row-gap:1mm;background:radial-gradient(ellipse at 78% 17%,#123876 0,transparent 46%),linear-gradient(112deg,#061744 0%,#071d50 62%,#05163e 100%);box-shadow:0 12px 40px #101a3030;position:relative;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
