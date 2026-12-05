@@ -1,5 +1,5 @@
 .identity{grid-area:identity;display:grid;grid-template-columns:20mm minmax(0,1fr);align-items:center;gap:2mm;min-width:0;position:relative;z-index:1}
-.brand-logo{display:block;width:20mm;height:20mm;object-fit:cover;border:.3mm solid #d7bd8a;border-radius:3mm}
+.brand-logo{display:block;width:20mm;height:20mm;object-fit:cover;border:.8mm solid transparent;border-radius:3mm;background:linear-gradient(#071b49,#071b49) padding-box,linear-gradient(135deg,#fff4bf 0%,#e8b63e 27%,#fff0a5 50%,#ad741b 76%,#f8dc82 100%) border-box}
 .wordmark{min-width:0;text-align:center}
 .identity h1{margin:0;color:#f3ce78;font-family:'Playfair Display',serif;font-size:12pt;font-style:italic;font-weight:600;line-height:1;letter-spacing:-.06em;white-space:nowrap}
 .identity .person{display:flex;align-items:center;gap:1mm;margin:1mm 0 0;color:#f3ce78;font-family:'Baskerville','Baskerville Old Face','Libre Baskerville',serif;font-size:9pt;font-weight:600;line-height:1;white-space:nowrap}

@@ -73,8 +73,11 @@ body {
   width: 21.5mm;
   height: 21.5mm;
   object-fit: cover;
-  border: .3mm solid #e8ba4b;
-  border-radius: 2.5mm;
+  border: .8mm solid transparent;
+  border-radius: 3mm;
+  background:
+    linear-gradient(#071b49, #071b49) padding-box,
+    linear-gradient(135deg, #fff4bf 0%, #e8b63e 27%, #fff0a5 50%, #ad741b 76%, #f8dc82 100%) border-box;
   box-shadow: 0 0 .8mm #ffe080, 0 0 2mm #f3ce7880;
 }
 
