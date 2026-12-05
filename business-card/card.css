@@ -73,7 +73,7 @@ body {
   width: 21.5mm;
   height: 21.5mm;
   object-fit: cover;
-  border: .8mm solid transparent;
+  border: 1.2mm solid transparent;
   border-radius: 3mm;
   background:
     linear-gradient(#071b49, #071b49) padding-box,
